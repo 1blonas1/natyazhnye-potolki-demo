@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Демо-сайт мастера по натяжным потолкам в Нижневартовске: виды потолков, примерный калькулятор стоимости и аренда инструмента. Цены, отзывы, фото и контакты — заглушки.">
+<meta name="theme-color" content="#f6f3ee">
+<meta name="robots" content="noindex, nofollow">
+<title>Высота — натяжные потолки в Нижневартовске · Демо</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23f6f3ee' width='32' height='32'/%3E%3Crect x='4' y='14' width='24' height='2' rx='1' fill='%239a6b3a'/%3E%3Crect x='6' y='19' width='20' height='1' fill='%23c4a574' opacity='.7'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f6f3ee;
+  --bg-elev: #fffcf8;
+  --ink: #1c1915;
+  --muted: #5e584f;
+  --accent: #9a6b3a;
+  --accent-deep: #6e4a26;
+  --gold: #c4a574;
+  --soft: #ece6dc;
+  --line: rgba(28, 25, 21, 0.13);
+  --line-strong: rgba(28, 25, 21, 0.22);
+  --dash: rgba(28, 25, 21, 0.32);
+  --glow: rgba(196, 165, 116, 0.45);
+  --shadow: 0 18px 40px rgba(28, 25, 21, 0.06);
+  --radius: 14px;
+  --header-stack: 6.6rem;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  font-size: 16px;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+::selection { background: var(--accent); color: var(--bg-elev); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+.top-stack {
+  position: relative;
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.demo {
+  background: var(--soft);
+  text-align: center;
+  padding: 7px 16px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.demo strong { color: var(--accent-deep); font-weight: 700; letter-spacing: 0.12em; }
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+}
+.logo {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  flex: 0 0 auto;
+}
+.logo small {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; }
+.nav a { color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.header-phone {
+  text-align: right;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  flex: 0 0 auto;
+}
+.header-phone small {
+  display: block;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: 3px;
+}
+.menu-btn {
+  display: none;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  padding: 8px 12px;
+  font: 700 11px/1 Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding: 64px 0 36px;
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+h1, h2, .serif { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+h1 {
+  font-size: 64px;
+  letter-spacing: -0.035em;
+  line-height: 1.06;
+  margin: 18px 0 16px;
+}
+h1 em { color: var(--accent); font-style: italic; }
+.hero-lead {
+  font-size: 16px;
+  max-width: 480px;
+  color: var(--muted);
+  margin: 0;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background: var(--accent);
+  color: #fffaf3;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+.btn:hover { background: var(--accent-deep); border-color: var(--accent-deep); transform: translateY(-2px); }
+.btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.btn.ghost:hover { background: var(--soft); transform: translateY(-2px); }
+.btn.wide { width: 100%; }
+.fine { font-size: 12px; color: var(--muted); line-height: 1.7; }
+.hero .fine { margin-top: 16px; max-width: 460px; }
+.art {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(255, 250, 240, 0.95), transparent 46%),
+    linear-gradient(180deg, #e7dfd2 0%, #d8cbb8 48%, #cfc3b1 100%);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.art svg { width: 100%; height: 100%; display: block; }
+.art-label {
+  position: absolute;
+  left: 20px;
+  bottom: 18px;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--ink) 55%, transparent);
+}
+.ribbon {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+  margin-bottom: 10px;
+}
+.ribbon span {
+  display: block;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+.ribbon small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.section { padding: 72px 0; }
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+.kicker {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+h2 {
+  font-size: 40px;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 8px 0 0;
+}
+.section-head p, .lead-right {
+  max-width: 300px;
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.service {
+  background: var(--soft);
+  padding: 22px 22px 24px;
+  min-height: 156px;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+}
+.service small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: auto;
+  padding-bottom: 20px;
+}
+.service h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.service p { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+.card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+.note {
+  background: #f3eadc;
+  border: 1px dashed var(--accent);
+  color: var(--accent-deep);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 13px;
+  margin: 0 0 20px;
+}
+.note strong { font-weight: 700; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.span-2 { grid-column: 1 / -1; }
+label, .lbl {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+input, select, textarea {
+  width: 100%;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.4 Arial, Helvetica, sans-serif;
+  padding: 12px 12px;
+  border-radius: 8px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%231c1915' stroke-width='1.4' d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+}
+textarea { min-height: 96px; resize: vertical; }
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-top: 4px; }
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+.check input {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  padding: 0;
+  accent-color: var(--accent);
+  -webkit-appearance: checkbox;
+  appearance: auto;
+  flex: 0 0 16px;
+}
+.result {
+  position: sticky;
+  top: calc(var(--header-stack) + 12px);
+}
+.result h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  margin: 0 0 8px;
+}
+.breakdown { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.breakdown li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+}
+.breakdown .sum, .breakdown .amt { color: var(--ink); }
+.breakdown .total {
+  border-bottom: 0;
+  margin-top: 6px;
+  padding-top: 16px;
+  font-size: 18px;
+  color: var(--ink);
+}
+.total-value { font-weight: 700; white-space: nowrap; }
+.empty-est { color: var(--muted); font-size: 14px; margin: 18px 0; }
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  counter-reset: step;
+}
+.step {
+  background: var(--soft);
+  border-radius: var(--radius);
+  padding: 22px 18px 24px;
+  min-height: 180px;
+}
+.step::before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+.step h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em; }
+.step p { margin: 0; font-size: 13px; color: var(--muted); }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "a a b c"
+    "a a d e"
+    "f f g g";
+  grid-auto-rows: 170px;
+  gap: 12px;
+}
+.tile:nth-child(1) { grid-area: a; }
+.tile:nth-child(2) { grid-area: b; }
+.tile:nth-child(3) { grid-area: c; }
+.tile:nth-child(4) { grid-area: d; }
+.tile:nth-child(5) { grid-area: e; }
+.tile:nth-child(6) { grid-area: f; }
+.tile:nth-child(7) { grid-area: g; }
+.tile {
+  background: var(--soft);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 16px;
+  position: relative;
+  overflow: hidden;
+}
+.tile::before {
+  content: "";
+  position: absolute;
+  inset: 18px 18px auto auto;
+  width: 28px;
+  height: 20px;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 25%, transparent);
+  border-radius: 3px;
+  opacity: 0.7;
+}
+.tile::after {
+  content: "";
+  position: absolute;
+  top: 22px;
+  right: 26px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ink) 25%, transparent);
+}
+.tile b { font-size: 13px; font-weight: 700; position: relative; }
+.tile small { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); position: relative; }
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.review {
+  border: 1px dashed var(--dash);
+  border-radius: var(--radius);
+  min-height: 200px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.quote-mark {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  line-height: 1;
+  color: var(--gold);
+}
+.review h3 { font-size: 16px; font-weight: 500; margin: 12px 0 8px; }
+.review p { margin: 0; font-size: 13px; color: var(--muted); }
+.review .who { margin-top: auto; padding-top: 20px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.chip {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font: 700 12px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+.chip:hover, .chip[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.tools {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.tool {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  width: 100%;
+  min-height: 230px;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.tool:hover { transform: translateY(-2px); border-color: var(--gold); }
+.tool.selected { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
+.tool-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--soft);
+  display: grid;
+  place-items: center;
+  margin-bottom: 8px;
+  color: var(--accent-deep);
+}
+.tool-icon svg { width: 26px; height: 26px; }
+.tool .cat {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.tool h3 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }
+.tool .rates { margin-top: auto; padding-top: 12px; font-size: 13px; color: var(--muted); }
+.tool .rates b { color: var(--ink); font-weight: 700; }
+.example-tag {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+.rental-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 20px;
+  align-items: start;
+}
+.terms {
+  margin-top: 16px;
+  padding: 18px 20px;
+  background: var(--soft);
+  border-radius: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.terms h3 { margin: 0 0 8px; font-size: 14px; color: var(--ink); }
+.terms ul { margin: 0; padding-left: 18px; }
+.terms li { margin: 6px 0; }
+.faq { display: grid; gap: 8px; }
+details {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 4px 18px;
+}
+summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+";
+  float: right;
+  color: var(--accent);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1;
+}
+details[open] summary::after { content: "–"; }
+details p { margin: 0 0 16px; color: var(--muted); font-size: 14px; max-width: 70ch; }
+.contact {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 20px;
+  align-items: start;
+}
+.contact-card {
+  background: var(--ink);
+  color: #f6f3ee;
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  min-height: 100%;
+}
+.contact-card .kicker { color: var(--gold); }
+.contact-card h2 { color: #fffaf3; }
+.phone-display {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  letter-spacing: -0.03em;
+  margin: 22px 0 8px;
+}
+.placeholder-flag {
+  display: inline-block;
+  border: 1px dashed var(--gold);
+  color: var(--gold);
+  padding: 3px 8px;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  vertical-align: middle;
+}
+.contact-card .fine { color: color-mix(in srgb, #f6f3ee 70%, transparent); }
+.contact-card .actions { margin-top: 22px; }
+.contact-card .btn.ghost { color: #fffaf3; border-color: color-mix(in srgb, #fffaf3 35%, transparent); }
+.contact-card .btn.ghost:hover { background: color-mix(in srgb, #fffaf3 10%, transparent); }
+.wa-preview {
+  display: none;
+  margin-top: 16px;
+  padding: 14px;
+  background: var(--soft);
+  border-radius: 10px;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.wa-preview.visible { display: block; }
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.footerline {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer strong { color: var(--ink); font-size: 16px; font-family: Georgia, serif; font-weight: 400; }
+.hidden { display: none !important; }
+@media (max-width: 980px) {
+  .wrap { padding: 0 22px; }
+  h1 { font-size: 48px; }
+  .hero, .calc-grid, .rental-grid, .contact { grid-template-columns: 1fr; }
+  .tools { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .ribbon { grid-template-columns: 1fr 1fr; gap: 18px 16px; }
+  .result { position: static; }
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "a a"
+      "b c"
+      "d e"
+      "f g";
+    grid-auto-rows: 150px;
+  }
+  .art { max-width: 520px; }
+}
+@media (max-width: 720px) {
+  :root { --header-stack: 7.4rem; }
+  .wrap { padding: 0 16px; }
+  .menu-btn { display: inline-flex; }
+  .nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    width: 100%;
+    z-index: 50;
+    background: var(--bg-elev);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 16px 28px rgba(28, 25, 21, 0.08);
+    padding: 8px 16px 16px;
+    flex-direction: column;
+    gap: 0;
+  }
+  .top-stack.is-open .nav { display: flex; }
+  .nav a { padding: 12px 8px; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--ink); }
+  header { padding: 12px 0; position: static; }
+  .header-phone { display: none; }
+  h1 { font-size: 36px; letter-spacing: -0.03em; }
+  h2 { font-size: 30px; }
+  .hero { padding: 36px 0 20px; gap: 28px; }
+  .services, .reviews, .checks, .fields { grid-template-columns: 1fr; }
+  .services { grid-template-columns: 1fr 1fr; }
+  .service { min-height: 140px; padding: 16px; }
+  .service h3 { font-size: 15px; }
+  .steps { grid-template-columns: 1fr; }
+  .step { min-height: 0; }
+  .tools { grid-template-columns: 1fr 1fr; }
+  .tool { min-height: 210px; padding: 14px; }
+  .gallery { grid-auto-rows: 140px; }
+  .section { padding: 52px 0; }
+  .section-head { display: block; }
+  .section-head p, .lead-right { max-width: 100%; margin-top: 12px; }
+  .card, .contact-card { padding: 22px 18px; }
+  .phone-display { font-size: 26px; }
+  .actions .btn { flex: 1 1 calc(50% - 6px); }
+  .hero .actions .btn:last-child { flex-basis: 100%; }
+}
+@media (max-width: 400px) {
+  h1 { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .tool { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="top-stack" id="top-stack">
+  <div class="demo">Демо-сайт · не официальная страница · <strong>цены, отзывы, фото и контакты — заглушки</strong></div>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#top">Высота<small>Натяжные потолки · Нижневартовск</small></a>
+      <nav class="nav" id="nav" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#calc">Расчёт</a>
+        <a href="#process">Этапы</a>
+        <a href="#gallery">Работы</a>
+        <a href="#rental">Аренда</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-phone">+7 (XXX) XXX-XX-XX<small>номер-заглушка</small></div>
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+    </header>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero wrap">
+    <div>
+      <div class="eyebrow">Нижневартовск · монтаж и аренда инструмента</div>
+      <h1>Ровный потолок.<br><em>Ваш свет.</em></h1>
+      <p class="hero-lead">Натяжные потолки под ваш интерьер: от классического матового полотна до парящих конструкций и световых линий. На сайте — примерный расчёт стоимости и аренда инструмента для монтажа.</p>
+      <div class="actions">
+        <a class="btn js-call" href="#contacts">Позвонить <span aria-hidden="true">↗</span></a>
+        <button class="btn ghost js-wa-hero" type="button">WhatsApp <span aria-hidden="true">↗</span></button>
+        <button class="btn ghost js-tg-hero" type="button">Telegram <span aria-hidden="true">↗</span></button>
+      </div>
+      <p class="fine">Телефон, WhatsApp и Telegram на этом демо — заглушки: <span style="white-space:nowrap">+7 (XXX) XXX-XX-XX</span>. Мастер подставит свои контакты. Цены на сайте примерные и не являются офертой.</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 500 500" role="img" aria-label="Декоративная схема парящего потолка со световой линией">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#d9cbb8"/>
+            <stop offset="100%" stop-color="#c3b29c"/>
+          </linearGradient>
+          <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fbf7f0"/>
+            <stop offset="100%" stop-color="#efe4d4"/>
+          </linearGradient>
+          <linearGradient id="glowline" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#fff4dc" stop-opacity="0.2"/>
+            <stop offset="50%" stop-color="#fffaf1"/>
+            <stop offset="100%" stop-color="#fff4dc" stop-opacity="0.2"/>
+          </linearGradient>
+          <filter id="softglow" x="-20%" y="-80%" width="140%" height="260%">
+            <feGaussianBlur stdDeviation="6" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <rect width="500" height="500" fill="#d8cbb8"/>
+        <polygon points="40,150 250,70 460,150 460,430 40,430" fill="url(#wall)"/>
+        <polygon points="40,150 250,70 460,150 430,175 250,110 70,175" fill="url(#ceil)"/>
+        <polygon points="78,172 250,116 422,172 410,182 250,132 90,182" fill="#f7f0e6"/>
+        <path d="M90 186 C160 210 340 210 410 186" fill="none" stroke="#fbeed4" stroke-width="7" stroke-linecap="round" filter="url(#softglow)"/>
+        <path d="M90 186 C160 210 340 210 410 186" fill="none" stroke="url(#glowline)" stroke-width="3" stroke-linecap="round"/>
+        <line x1="40" y1="150" x2="40" y2="430" stroke="#b7a58e" stroke-width="1.2"/>
+        <line x1="460" y1="150" x2="460" y2="430" stroke="#b7a58e" stroke-width="1.2"/>
+        <line x1="40" y1="430" x2="460" y2="430" stroke="#b7a58e" stroke-width="1.2"/>
+        <rect x="210" y="300" width="80" height="130" fill="#c9b8a2"/>
+        <rect x="238" y="340" width="24" height="90" fill="#b9a790"/>
+        <circle cx="250" cy="200" r="7" fill="#f4e6c8" opacity="0.95"/>
+        <circle cx="190" cy="196" r="4" fill="#f4e6c8" opacity="0.75"/>
+        <circle cx="310" cy="196" r="4" fill="#f4e6c8" opacity="0.75"/>
+      </svg>
+      <div class="art-label">Декоративная схема · не фото работы</div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="ribbon">
+      <div><span>Нижневартовск</span><small>Город размещения</small></div>
+      <div><span>Монтаж потолков</span><small>Виды и комплектации</small></div>
+      <div><span>Примерный расчёт</span><small>Калькулятор на сайте</small></div>
+      <div><span>Аренда инструмента</span><small>Посуточно, по запросу</small></div>
+    </div>
+  </div>
+
+  <section class="section wrap" id="services">
+    <div class="section-head">
+      <div>
+        <div class="kicker">01 / Услуги</div>
+        <h2>Какой потолок<br>вам нужен.</h2>
+      </div>
+      <p>Описания общие, без привязки к конкретной компании. Состав работ и материалы мастер уточнит на замере.</p>
+    </div>
+    <div class="services">
+      <article class="service"><small>01 · Полотно</small><h3>Матовые</h3><p>Спокойная поверхность без блеска, подходит к большинству интерьеров.</p></article>
+      <article class="service"><small>02 · Полотно</small><h3>Глянцевые</h3><p>Зеркальный эффект: комната кажется светлее и выше.</p></article>
+      <article class="service"><small>03 · Полотно</small><h3>Сатиновые</h3><p>Мягкий шелковистый отблеск — между матовым и глянцем.</p></article>
+      <article class="service"><small>04 · Полотно</small><h3>Тканевые</h3><p>Текстильное полотно с особой фактурой. Возможность и тип — после замера.</p></article>
+      <article class="service"><small>05 · Конструкция</small><h3>Многоуровневые</h3><p>Несколько плоскостей, ниши и переходы для зонирования комнаты.</p></article>
+      <article class="service"><small>06 · Конструкция</small><h3>Парящие</h3><p>Зазор по периметру с подсветкой: потолок визуально «отрывается» от стен.</p></article>
+      <article class="service"><small>07 · Свет</small><h3>Подсветка и звёздное небо</h3><p>Контурный свет, оптоволокно или проекция. Схему света согласуют отдельно.</p></article>
+      <article class="service"><small>08 · Свет</small><h3>Световые линии</h3><p>Аккуратные светящиеся полосы в плоскости потолка.</p></article>
+      <article class="service"><small>09 · Профиль</small><h3>Теневой профиль</h3><p>Теневой зазор у стены без декоративной вставки.</p></article>
+      <article class="service"><small>10 · Монтаж</small><h3>Установка светильников</h3><p>Точечные светильники, люстры и вывод питания под вашу схему.</p></article>
+      <article class="service"><small>11 · Монтаж</small><h3>Демонтаж</h3><p>Снятие старого натяжного потолка, если это нужно перед новой установкой.</p></article>
+      <article class="service"><small>12 · Сервис</small><h3>Ремонт полотна</h3><p>Возможность ремонта порезов и провисаний мастер оценит на месте.</p></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="calc">
+    <div class="section-head">
+      <div>
+        <div class="kicker">02 / Калькулятор</div>
+        <h2>Прикинуть стоимость.</h2>
+      </div>
+      <p>Считается по примерным ставкам из настроек сайта. Это не коммерческое предложение и не точный прайс.</p>
+    </div>
+    <div class="calc-grid">
+      <form class="card" id="calc-form" novalidate>
+        <p class="note"><strong>Цены примерные, мастер подставит свои.</strong> Ставки задаются в блоке настроек цен в начале скрипта страницы и отмечены как пример. Итог не является офертой: точную сумму считают после замера.</p>
+        <div class="fields">
+          <div class="field">
+            <label for="length">Длина комнаты, м</label>
+            <input id="length" name="length" type="number" inputmode="decimal" min="0" step="0.01" placeholder="например, 5.2">
+          </div>
+          <div class="field">
+            <label for="width">Ширина комнаты, м</label>
+            <input id="width" name="width" type="number" inputmode="decimal" min="0" step="0.01" placeholder="например, 3.4">
+          </div>
+          <div class="field span-2">
+            <label for="area">Площадь, кв. м — или введите сами</label>
+            <input id="area" name="area" type="number" inputmode="decimal" min="0" step="0.01" placeholder="заполнится из длины и ширины">
+          </div>
+          <div class="field span-2">
+            <label for="ctype">Тип полотна</label>
+            <select id="ctype" name="ctype">
+              <option value="matte">Матовое</option>
+              <option value="gloss">Глянцевое</option>
+              <option value="satin">Сатиновое</option>
+              <option value="fabric">Тканевое</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="spots">Точечные светильники, шт.</label>
+            <input id="spots" name="spots" type="number" inputmode="numeric" min="0" step="1" value="0">
+          </div>
+          <div class="field">
+            <label for="chandeliers">Люстры / крупные светильники, шт.</label>
+            <input id="chandeliers" name="chandeliers" type="number" inputmode="numeric" min="0" step="1" value="0">
+          </div>
+          <div class="field span-2">
+            <span class="lbl">Дополнительно</span>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="opt" value="multilevel"> Многоуровневый</label>
+              <label class="check"><input type="checkbox" name="opt" value="floating"> Парящий</label>
+              <label class="check"><input type="checkbox" name="opt" value="starry"> Звёздное небо / подсветка</label>
+              <label class="check"><input type="checkbox" name="opt" value="lightlines"> Световые линии</label>
+              <label class="check"><input type="checkbox" name="opt" value="shadow"> Теневой профиль</label>
+              <label class="check"><input type="checkbox" name="opt" value="dismantling"> Демонтаж старого</label>
+            </div>
+          </div>
+        </div>
+      </form>
+      <aside class="card result" aria-live="polite">
+        <h3>Примерная оценка</h3>
+        <p class="fine" style="margin-top:0">Цены примерные, мастер подставит свои.</p>
+        <p class="empty-est" id="calc-empty">Укажите длину и ширину или площадь — здесь появится расчёт.</p>
+        <ul class="breakdown hidden" id="calc-lines"></ul>
+        <div class="actions">
+          <button class="btn wide" type="button" id="calc-wa">Отправить расчёт в WhatsApp</button>
+        </div>
+        <div class="wa-preview" id="calc-preview"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section wrap" id="process">
+    <div class="section-head">
+      <div>
+        <div class="kicker">03 / Как обычно проходит работа</div>
+        <h2>Понятные шаги.</h2>
+      </div>
+      <p>Общая схема, без обещания сроков и гарантий. Конкретный порядок мастер согласует с вами сам.</p>
+    </div>
+    <div class="steps">
+      <article class="step"><h3>Заявка</h3><p>Вы оставляете запрос через форму, WhatsApp или звонок и кратко описываете комнату.</p></article>
+      <article class="step"><h3>Замер</h3><p>На месте снимают размеры, обсуждают полотно, свет и профиль.</p></article>
+      <article class="step"><h3>Расчёт</h3><p>После замера мастер называет точную стоимость. Цифра с сайта — только ориентир.</p></article>
+      <article class="step"><h3>Монтаж</h3><p>В согласованный день устанавливают конструкцию, полотно и светильники.</p></article>
+      <article class="step"><h3>Сдача</h3><p>Вместе смотрите результат и уточняете оставшиеся вопросы по уходу.</p></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="gallery">
+    <div class="section-head">
+      <div>
+        <div class="kicker">04 / Галерея</div>
+        <h2>Покажите работу<br>в деталях.</h2>
+      </div>
+      <p>Здесь нет стоковых фото и снимков чужих объектов. Плитки — места под ваши работы.</p>
+    </div>
+    <div class="gallery">
+      <div class="tile wide"><b>Фото ваших работ</b><small>Гостиная · матовый потолок</small></div>
+      <div class="tile"><b>Фото ваших работ</b><small>Световые линии</small></div>
+      <div class="tile"><b>Фото ваших работ</b><small>Парящий профиль</small></div>
+      <div class="tile tall"><b>Фото ваших работ</b><small>Звёздное небо</small></div>
+      <div class="tile"><b>Фото ваших работ</b><small>Теневой профиль</small></div>
+      <div class="tile"><b>Фото ваших работ</b><small>Многоуровневый</small></div>
+      <div class="tile wide"><b>Фото ваших работ</b><small>Кухня или санузел · до / после</small></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="reviews">
+    <div class="section-head">
+      <div>
+        <div class="kicker">05 / Отзывы</div>
+        <h2>Опыт ваших клиентов.</h2>
+      </div>
+      <p>Реальные отзывы не добавлялись. Это пустые карточки-заглушки.</p>
+    </div>
+    <div class="reviews">
+      <article class="review"><div class="quote-mark" aria-hidden="true">“</div><h3>Здесь будут отзывы ваших клиентов</h3><p>Место под текст отзыва, оценку и источник. Ничего не выдумано.</p><div class="who">Имя клиента · дата</div></article>
+      <article class="review"><div class="quote-mark" aria-hidden="true">“</div><h3>Здесь будут отзывы ваших клиентов</h3><p>Место под текст отзыва, оценку и источник. Ничего не выдумано.</p><div class="who">Имя клиента · дата</div></article>
+      <article class="review"><div class="quote-mark" aria-hidden="true">“</div><h3>Здесь будут отзывы ваших клиентов</h3><p>Место под текст отзыва, оценку и источник. Ничего не выдумано.</p><div class="who">Имя клиента · дата</div></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="rental">
+    <div class="section-head">
+      <div>
+        <div class="kicker">06 / Аренда инструмента</div>
+        <h2>Инструмент<br>на срок работ.</h2>
+      </div>
+      <p>Каталог-заглушка. Ставки за сутки и залог примерные, мастер подставит свои. Наличие нужно подтверждать.</p>
+    </div>
+    <p class="note"><strong>Цены примерные, мастер подставит свои.</strong> Суммы в карточках и в расчёте бронирования не являются действующим прайсом аренды.</p>
+    <div class="filters" id="rental-filters" role="group" aria-label="Фильтр по категориям"></div>
+    <div class="tools" id="tools"></div>
+    <div class="rental-grid">
+      <form class="card" id="rental-form" novalidate>
+        <h3 class="serif" style="margin:0 0 16px;font-size:24px;letter-spacing:-0.03em;">Запрос на аренду</h3>
+        <div class="fields">
+          <div class="field span-2">
+            <label for="rental-tool">Инструмент</label>
+            <select id="rental-tool" name="tool" required></select>
+          </div>
+          <div class="field">
+            <label for="date-from">Дата начала</label>
+            <input id="date-from" name="from" type="date" required>
+          </div>
+          <div class="field">
+            <label for="date-to">Дата окончания</label>
+            <input id="date-to" name="to" type="date" required>
+          </div>
+          <div class="field">
+            <label for="rental-name">Ваше имя</label>
+            <input id="rental-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться">
+          </div>
+          <div class="field">
+            <label for="rental-phone">Телефон</label>
+            <input id="rental-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7">
+          </div>
+          <div class="field span-2">
+            <label for="rental-comment">Комментарий</label>
+            <textarea id="rental-comment" name="comment" placeholder="Доставка, адрес, уточнения"></textarea>
+          </div>
+        </div>
+        <div class="actions" style="margin-top:18px">
+          <button class="btn wide" type="submit" id="rental-wa">Отправить запрос в WhatsApp</button>
+        </div>
+        <div class="wa-preview" id="rental-preview"></div>
+      </form>
+      <div>
+        <aside class="card result" aria-live="polite">
+          <h3>Примерная сумма</h3>
+          <p class="fine" style="margin-top:0">Цены примерные, мастер подставит свои. Залог обычно возвращается при сдаче инструмента в исправном виде — это тоже нужно подтвердить у мастера.</p>
+          <p class="empty-est" id="rental-empty">Выберите инструмент и даты.</p>
+          <ul class="breakdown hidden" id="rental-lines"></ul>
+        </aside>
+        <div class="terms">
+          <h3>Условия аренды — заглушка</h3>
+          <ul>
+            <li><strong>Залог.</strong> Сумма в карточке указана как пример. Когда и как он возвращается, мастер пропишет сам.</li>
+            <li><strong>Документы.</strong> Какие документы нужны для выдачи — место под правила мастера. Здесь ничего не утверждается.</li>
+            <li><strong>Доставка.</strong> Самовывоз или доставка, зона и стоимость доставки уточняются при бронировании.</li>
+            <li><strong>Наличие и срок.</strong> Календарь на сайте не проверяет склад. Даты в заявке — это запрос, а не подтверждённая бронь.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <div class="section-head">
+      <div>
+        <div class="kicker">07 / Вопросы</div>
+        <h2>Коротко о главном.</h2>
+      </div>
+      <p>Ответы общие, без обещаний за конкретного мастера.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Цены на сайте настоящие?</summary>
+        <p>Нет. Все ставки в калькуляторе и в аренде — примерные заглушки. Их можно заменить в объекте настроек в начале скрипта. Точную стоимость мастер считает после замера или после подтверждения аренды.</p>
+      </details>
+      <details>
+        <summary>Чем отличаются матовый, глянцевый и сатиновый потолок?</summary>
+        <p>Матовый почти не отражает свет и выглядит спокойно. Глянцевый даёт зеркальный блеск и визуально расширяет комнату. Сатиновый даёт мягкий, шелковистый отблеск. Тканевое полотно отличается фактурой и способом монтажа — его возможность уточняют на замере.</p>
+      </details>
+      <details>
+        <summary>Что такое парящий потолок, световые линии и теневой профиль?</summary>
+        <p>Парящий потолок — это зазор по периметру с подсветкой. Световые линии — светящиеся полосы в самой плоскости потолка. Теневой профиль оставляет аккуратную теневую щель у стены без декоративной вставки. Какой вариант подойдёт вашей комнате, решают на замере.</p>
+      </details>
+      <details>
+        <summary>Нужно ли выносить мебель перед монтажом?</summary>
+        <p>Обычно нужен доступ к стенам и потолку: крупную мебель отодвигают, комнату освобождают по возможности. Точный объём подготовки мастер называет после осмотра.</p>
+      </details>
+      <details>
+        <summary>Можно ли встроить светильники и люстру?</summary>
+        <p>Да, это обычная часть монтажа: точечные светильники, выводы под люстру, иногда световые линии. Схему света и количество точек лучше согласовать заранее. В калькуляторе есть поля под количество приборов — только для примерной оценки.</p>
+      </details>
+      <details>
+        <summary>Сколько занимает установка?</summary>
+        <p>Срок зависит от площади, конструкции и готовности комнаты. На этом демо срок не указан специально: его нельзя честно назвать без замера. Спросите мастера после расчёта.</p>
+      </details>
+      <details>
+        <summary>Как забронировать инструмент?</summary>
+        <p>Выберите позицию в каталоге, укажите даты, имя и телефон и отправьте запрос в WhatsApp. Пока номер на сайте — заглушка, сообщение можно скопировать и отправить мастеру самостоятельно. Бронь считается подтверждённой только после его ответа.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section wrap" id="contacts">
+    <div class="section-head">
+      <div>
+        <div class="kicker">08 / Контакты</div>
+        <h2>Оставьте заявку.</h2>
+      </div>
+      <p>Форма работает только в браузере: она собирает текст сообщения для WhatsApp, без отправки на сервер.</p>
+    </div>
+    <div class="contact">
+      <div class="contact-card">
+        <div class="kicker">Нижневартовск</div>
+        <h2>Высота</h2>
+        <p class="fine">Демо-бренд для мастера по натяжным потолкам. Адрес офиса или цеха здесь не указан: его добавит владелец сайта.</p>
+        <div class="phone-display">+7 (XXX) XXX-XX-XX</div>
+        <span class="placeholder-flag">номер-заглушка</span>
+        <p class="fine" style="margin-top:14px">Позвоните, напишите в WhatsApp или в Telegram — после того как мастер подставит свои контакты в настройках страницы.</p>
+        <div class="actions">
+          <a class="btn js-call" href="#contacts">Позвонить</a>
+          <button class="btn ghost js-wa-hero" type="button">WhatsApp</button>
+          <button class="btn ghost js-tg-hero" type="button">Telegram</button>
+        </div>
+      </div>
+      <form class="card" id="lead-form" novalidate>
+        <div class="fields">
+          <div class="field">
+            <label for="lead-name">Имя</label>
+            <input id="lead-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться">
+          </div>
+          <div class="field">
+            <label for="lead-phone">Телефон</label>
+            <input id="lead-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7">
+          </div>
+          <div class="field span-2">
+            <label for="lead-topic">Тема</label>
+            <select id="lead-topic" name="topic">
+              <option value="install">Монтаж натяжного потолка</option>
+              <option value="repair">Ремонт или демонтаж</option>
+              <option value="rental">Аренда инструмента</option>
+              <option value="other">Другой вопрос</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lead-area">Площадь, кв. м — если знаете</label>
+            <input id="lead-area" name="area" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Необязательно">
+          </div>
+          <div class="field">
+            <label for="lead-room">Комната</label>
+            <input id="lead-room" name="room" type="text" placeholder="Гостиная, кухня…">
+          </div>
+          <div class="field span-2">
+            <label for="lead-message">Сообщение</label>
+            <textarea id="lead-message" name="message" placeholder="Коротко опишите задачу"></textarea>
+          </div>
+        </div>
+        <div class="actions" style="margin-top:18px">
+          <button class="btn wide" type="submit">Написать в WhatsApp</button>
+        </div>
+        <div class="wa-preview" id="lead-preview"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footerline">
+    <div>
+      <strong>Высота</strong>
+      <div>Демо-сайт натяжных потолков · Нижневартовск</div>
+    </div>
+    <div>Цены, отзывы, фото, адрес и телефон не настоящие. Ничего не отправляется на сервер.</div>
+    <div>Не является официальным сайтом компании</div>
+  </div>
+</footer>
+
+<script>
+/* =============================================================================
+   НАСТРОЙКИ САЙТА
+   Подставьте контакты мастера. Пока стоят заглушки, кнопки не открывают
+   чужой WhatsApp/Telegram, а показывают готовый текст для копирования.
+   ============================================================================= */
+const SITE = {
+  brand: "Высота",
+  city: "Нижневартовск",
+  /* ЗАГЛУШКА: замените на реальный номер, например "+7 (900) 123-45-67" */
+  phoneDisplay: "+7 (XXX) XXX-XX-XX",
+  /* ЗАГЛУШКА: только цифры, например "79001234567". Пусто = контакты-заглушки */
+  phoneDigits: "",
+  /* ЗАГЛУШКА: username без @, например "master_nv". Пусто = заглушка */
+  telegram: "",
+  contactsArePlaceholder: true
+};
+
+/* =============================================================================
+   PRICE_CONFIG — ПРИМЕРНЫЕ ЦЕНЫ, МАСТЕР ПОДСТАВИТ СВОИ
+   Все значения ниже — вымышленные примеры для работы калькулятора.
+   Они подписаны на странице как примерные и не являются прайсом.
+   Единица: рубли. Ставки за м² или за штуку — см. комментарии.
+   ============================================================================= */
+const PRICE_CONFIG = {
+  _comment: "Цены примерные, мастер подставит свои. Не оферта.",
+  example: true,
+  currency: "₽",
+  perM2: {
+    matte: 450,        // пример, ₽/м² — матовое полотно с монтажом
+    gloss: 500,        // пример, ₽/м²
+    satin: 520,        // пример, ₽/м²
+    fabric: 800        // пример, ₽/м²
+  },
+  extrasPerM2: {
+    multilevel: 350,   // пример, доплата ₽/м²
+    floating: 400,     // пример, доплата ₽/м²
+    starry: 900,       // пример, доплата ₽/м²
+    lightlines: 700,   // пример, доплата ₽/м²
+    shadow: 250,       // пример, доплата ₽/м²
+    dismantling: 150   // пример, ₽/м²
+  },
+  fixtureSpot: 400,         // пример, ₽ за точечный светильник
+  fixtureChandelier: 800    // пример, ₽ за люстру / крупный светильник
+};
+
+const PRICE_LABELS = {
+  matte: "Матовое полотно",
+  gloss: "Глянцевое полотно",
+  satin: "Сатиновое полотно",
+  fabric: "Тканевое полотно",
+  multilevel: "Многоуровневый",
+  floating: "Парящий профиль",
+  starry: "Подсветка / звёздное небо",
+  lightlines: "Световые линии",
+  shadow: "Теневой профиль",
+  dismantling: "Демонтаж старого"
+};
+
+/* =============================================================================
+   RENTAL_CONFIG — ПРИМЕРНЫЕ СТАВКИ АРЕНДЫ, МАСТЕР ПОДСТАВИТ СВОИ
+   pricePerDay и deposit — вымышленные примеры в рублях.
+   ============================================================================= */
+const RENTAL_CONFIG = {
+  _comment: "Цены примерные, мастер подставит свои. Не оферта.",
+  example: true,
+  tools: [
+    { id: "heat-gun", name: "Тепловая пушка газовая", category: "Обогрев", pricePerDay: 800, deposit: 5000 },
+    { id: "hammer", name: "Перфоратор", category: "Электроинструмент", pricePerDay: 500, deposit: 4000 },
+    { id: "laser", name: "Лазерный уровень / нивелир", category: "Измерение", pricePerDay: 600, deposit: 5000 },
+    { id: "ladder", name: "Стремянка", category: "Доступ", pricePerDay: 300, deposit: 2000 },
+    { id: "tower", name: "Вышка-тура", category: "Доступ", pricePerDay: 900, deposit: 8000 },
+    { id: "harpoon", name: "Гарпунный шпатель, набор", category: "Для потолков", pricePerDay: 250, deposit: 2000 },
+    { id: "miter", name: "Багетная пила / стусло", category: "Для потолков", pricePerDay: 350, deposit: 2500 },
+    { id: "driver", name: "Шуруповёрт", category: "Электроинструмент", pricePerDay: 400, deposit: 3000 },
+    { id: "vac", name: "Пылесос строительный", category: "Электроинструмент", pricePerDay: 450, deposit: 3500 }
+  ]
+};
+
+const ICONS = {
+  "heat-gun": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="8" width="11" height="8" rx="1"/><path d="M14 10h4l3-2v8l-3-2h-4"/><path d="M6 16v3M10 16v3"/></svg>',
+  "hammer": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 13 5 21"/><path d="M10 7h9l1 3-6 2-1 3H9l1-3-4-1 1-3h3z"/></svg>',
+  "laser": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>',
+  "ladder": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 21 10 3h4l3 18"/><path d="M8.2 16h8.2M8.8 11h7M9.4 6h6"/></svg>',
+  "tower": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M6 9h12M6 15h12M9 3v18M15 3v18"/></svg>',
+  "harpoon": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16h12l4-4"/><path d="M14 8h6v6"/><path d="M4 16c0 3 3 5 6 4"/></svg>',
+  "miter": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 18h18"/><path d="M6 18V8l6-4 6 8v6"/><path d="M12 4v14"/></svg>',
+  "driver": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="2" width="6" height="8" rx="1"/><path d="M12 10v10M9 20h6M10 6h4"/></svg>',
+  "vac": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="9" width="10" height="11" rx="2"/><path d="M13 12h5l3 3v5h-6"/><circle cx="7" cy="20.5" r="1.5"/><circle cx="17" cy="20.5" r="1.5"/></svg>'
+};
+
+function money(n) {
+  return Math.round(n).toLocaleString("ru-RU") + "\u00a0₽";
+}
+function plural(n, one, few, many) {
+  const n10 = n % 10, n100 = n % 100;
+  if (n10 === 1 && n100 !== 11) return one;
+  if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return few;
+  return many;
+}
+function hasRealPhone() {
+  const d = (SITE.phoneDigits || "").replace(/\D/g, "");
+  return !SITE.contactsArePlaceholder && d.length >= 11 && !/x/i.test(SITE.phoneDisplay);
+}
+function waUrl(text) {
+  const d = (SITE.phoneDigits || "").replace(/\D/g, "");
+  return "https://wa.me/" + d + "?text=" + encodeURIComponent(text);
+}
+function showPreview(el, text, triedExternal) {
+  if (!el) return;
+  el.classList.add("visible");
+  const hint = hasRealPhone() && triedExternal
+    ? "Если WhatsApp не открылся, скопируйте текст ниже."
+    : "Номер WhatsApp на сайте — заглушка. Скопируйте текст и отправьте мастеру, когда будут указаны его контакты.";
+  el.textContent = hint + "\n\n" + text;
+}
+function openWhatsApp(text, previewEl) {
+  if (hasRealPhone()) {
+    window.open(waUrl(text), "_blank", "noopener");
+    showPreview(previewEl, text, true);
+  } else {
+    showPreview(previewEl, text, false);
+  }
+}
+
+/* --- menu --- */
+const stack = document.getElementById("top-stack");
+const menuBtn = document.getElementById("menu-btn");
+menuBtn.addEventListener("click", () => {
+  const open = stack.classList.toggle("is-open");
+  menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  menuBtn.textContent = open ? "Закрыть" : "Меню";
+});
+document.getElementById("nav").addEventListener("click", (e) => {
+  if (e.target.closest("a")) {
+    stack.classList.remove("is-open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.textContent = "Меню";
+  }
+});
+
+document.querySelectorAll(".js-call").forEach((el) => {
+  el.addEventListener("click", (e) => {
+    if (!hasRealPhone()) {
+      e.preventDefault();
+      const lead = document.getElementById("lead-preview");
+      showPreview(lead, "Номер телефона ещё не подставлен. Сейчас на сайте стоит заглушка " + SITE.phoneDisplay + ".");
+      document.getElementById("contacts").scrollIntoView({ behavior: "smooth" });
+    } else {
+      el.setAttribute("href", "tel:+" + SITE.phoneDigits.replace(/\D/g, ""));
+    }
+  });
+});
+function introMessage() {
+  return "Здравствуйте! Пишу по демо-сайту «" + SITE.brand + "» (" + SITE.city + "). Хочу уточнить по натяжным потолкам.";
+}
+document.querySelectorAll(".js-wa-hero").forEach((el) => {
+  el.addEventListener("click", () => {
+    openWhatsApp(introMessage(), document.getElementById("lead-preview"));
+    document.getElementById("contacts").scrollIntoView({ behavior: "smooth" });
+  });
+});
+document.querySelectorAll(".js-tg-hero").forEach((el) => {
+  el.addEventListener("click", () => {
+    const preview = document.getElementById("lead-preview");
+    if (SITE.telegram && !SITE.contactsArePlaceholder) {
+      window.open("https://t.me/" + SITE.telegram.replace(/^@/, ""), "_blank", "noopener");
+    } else {
+      showPreview(preview, "Telegram на сайте — заглушка. Когда мастер укажет свой аккаунт, кнопка будет открывать чат.\n\n" + introMessage());
+      document.getElementById("contacts").scrollIntoView({ behavior: "smooth" });
+    }
+  });
+});
+
+/* --- calculator --- */
+const lengthInput = document.getElementById("length");
+const widthInput = document.getElementById("width");
+const areaInput = document.getElementById("area");
+let areaManual = false;
+let lastCalc = null;
+
+function readNumber(el) {
+  const v = String(el.value).trim().replace(",", ".");
+  if (v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) && n >= 0 ? n : null;
+}
+function computeArea() {
+  if (areaManual) return readNumber(areaInput);
+  const l = readNumber(lengthInput);
+  const w = readNumber(widthInput);
+  if (l && w) return Math.round(l * w * 100) / 100;
+  return readNumber(areaInput);
+}
+function calcEstimate() {
+  const area = computeArea();
+  const type = document.getElementById("ctype").value;
+  const spots = readNumber(document.getElementById("spots")) || 0;
+  const chandeliers = readNumber(document.getElementById("chandeliers")) || 0;
+  const opts = [...document.querySelectorAll("#calc-form input[name=opt]:checked")].map((i) => i.value);
+  if (!area || area <= 0) {
+    lastCalc = null;
+    return null;
+  }
+  const lines = [];
+  const baseRate = PRICE_CONFIG.perM2[type];
+  const base = area * baseRate;
+  lines.push({ label: PRICE_LABELS[type] + " · " + area + " м² × " + money(baseRate), amount: base });
+  opts.forEach((key) => {
+    const rate = PRICE_CONFIG.extrasPerM2[key];
+    const amount = area * rate;
+    lines.push({ label: PRICE_LABELS[key] + " · " + area + " м² × " + money(rate), amount });
+  });
+  if (spots > 0) {
+    lines.push({ label: "Точечные светильники · " + spots + " × " + money(PRICE_CONFIG.fixtureSpot), amount: spots * PRICE_CONFIG.fixtureSpot });
+  }
+  if (chandeliers > 0) {
+    lines.push({ label: "Люстры / крупные светильники · " + chandeliers + " × " + money(PRICE_CONFIG.fixtureChandelier), amount: chandeliers * PRICE_CONFIG.fixtureChandelier });
+  }
+  const total = lines.reduce((s, x) => s + x.amount, 0);
+  lastCalc = { area, type, spots, chandeliers, opts, lines, total };
+  return lastCalc;
+}
+function renderCalc() {
+  const est = calcEstimate();
+  const empty = document.getElementById("calc-empty");
+  const list = document.getElementById("calc-lines");
+  if (!est) {
+    empty.classList.remove("hidden");
+    list.classList.add("hidden");
+    list.innerHTML = "";
+    return;
+  }
+  empty.classList.add("hidden");
+  list.classList.remove("hidden");
+  list.innerHTML = est.lines.map((l) => "<li><span>" + l.label + "</span><span class='amt'>" + money(l.amount) + "</span></li>").join("") +
+    "<li class='total'><span>Итого примерно</span><span class='total-value'>" + money(est.total) + "</span></li>" +
+    "<li><span>Это пример по заглушкам в настройках страницы, не оферта</span><span></span></li>";
+}
+function calcMessage() {
+  const est = lastCalc || calcEstimate();
+  const parts = ["Здравствуйте! Пишу по демо-сайту «" + SITE.brand + "». Прошу уточнить расчёт натяжного потолка."];
+  if (est) {
+    parts.push("Площадь: " + est.area + " м²");
+    parts.push("Тип: " + PRICE_LABELS[est.type]);
+    if (est.spots) parts.push("Точечные светильники: " + est.spots + " шт.");
+    if (est.chandeliers) parts.push("Люстры: " + est.chandeliers + " шт.");
+    if (est.opts.length) parts.push("Дополнительно: " + est.opts.map((k) => PRICE_LABELS[k]).join(", "));
+    parts.push("Примерная оценка по сайту: " + money(est.total) + " (цены примерные, не оферта).");
+  } else {
+    parts.push("Площадь пока не указал, нужен замер / консультация.");
+  }
+  return parts.join("\n");
+}
+lengthInput.addEventListener("input", () => {
+  areaManual = false;
+  const l = readNumber(lengthInput);
+  const w = readNumber(widthInput);
+  if (l && w) areaInput.value = String(Math.round(l * w * 100) / 100);
+  renderCalc();
+});
+widthInput.addEventListener("input", () => {
+  areaManual = false;
+  const l = readNumber(lengthInput);
+  const w = readNumber(widthInput);
+  if (l && w) areaInput.value = String(Math.round(l * w * 100) / 100);
+  renderCalc();
+});
+areaInput.addEventListener("input", () => { areaManual = true; renderCalc(); });
+document.getElementById("calc-form").addEventListener("input", renderCalc);
+document.getElementById("calc-wa").addEventListener("click", () => {
+  openWhatsApp(calcMessage(), document.getElementById("calc-preview"));
+});
+renderCalc();
+
+/* --- rental --- */
+let rentalFilter = "Все";
+let selectedToolId = RENTAL_CONFIG.tools[0].id;
+const categories = ["Все", ...Array.from(new Set(RENTAL_CONFIG.tools.map((t) => t.category)))];
+const filtersEl = document.getElementById("rental-filters");
+const toolsEl = document.getElementById("tools");
+const toolSelect = document.getElementById("rental-tool");
+
+function toolById(id) { return RENTAL_CONFIG.tools.find((t) => t.id === id); }
+
+function renderFilters() {
+  filtersEl.innerHTML = categories.map((c) =>
+    '<button type="button" class="chip" data-cat="' + c + '" aria-pressed="' + (c === rentalFilter) + '">' + c + "</button>"
+  ).join("");
+}
+function renderTools() {
+  const list = RENTAL_CONFIG.tools.filter((t) => rentalFilter === "Все" || t.category === rentalFilter);
+  toolsEl.innerHTML = list.map((t) =>
+    '<button type="button" class="tool' + (t.id === selectedToolId ? " selected" : "") + '" data-id="' + t.id + '">' +
+      '<div class="tool-icon">' + (ICONS[t.id] || "") + "</div>" +
+      '<div class="cat">' + t.category + "</div>" +
+      "<h3>" + t.name + "</h3>" +
+      '<div class="rates">Сутки: <b>' + money(t.pricePerDay) + '</b><span class="example-tag">пример</span><br>Залог: <b>' + money(t.deposit) + '</b><span class="example-tag">пример</span></div>' +
+    "</button>"
+  ).join("");
+}
+function fillToolSelect() {
+  toolSelect.innerHTML = RENTAL_CONFIG.tools.map((t) =>
+    '<option value="' + t.id + '"' + (t.id === selectedToolId ? " selected" : "") + ">" + t.name + "</option>"
+  ).join("");
+}
+filtersEl.addEventListener("click", (e) => {
+  const btn = e.target.closest(".chip");
+  if (!btn) return;
+  rentalFilter = btn.getAttribute("data-cat");
+  renderFilters();
+  renderTools();
+});
+toolsEl.addEventListener("click", (e) => {
+  const btn = e.target.closest(".tool");
+  if (!btn) return;
+  selectedToolId = btn.getAttribute("data-id");
+  toolSelect.value = selectedToolId;
+  renderTools();
+  renderRental();
+  document.getElementById("rental-form").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+toolSelect.addEventListener("change", () => {
+  selectedToolId = toolSelect.value;
+  renderTools();
+  renderRental();
+});
+
+const dateFrom = document.getElementById("date-from");
+const dateTo = document.getElementById("date-to");
+(function initDates() {
+  const today = new Date();
+  const iso = today.toISOString().slice(0, 10);
+  dateFrom.min = iso;
+  dateTo.min = iso;
+})();
+dateFrom.addEventListener("change", () => {
+  if (dateFrom.value) dateTo.min = dateFrom.value;
+  if (dateTo.value && dateTo.value < dateFrom.value) dateTo.value = dateFrom.value;
+  renderRental();
+});
+dateTo.addEventListener("change", renderRental);
+
+function rentalDays(fromStr, toStr) {
+  if (!fromStr || !toStr) return 0;
+  const from = new Date(fromStr + "T00:00:00");
+  const to = new Date(toStr + "T00:00:00");
+  if (Number.isNaN(from.getTime()) || Number.isNaN(to.getTime()) || to < from) return 0;
+  const diff = Math.round((to - from) / 86400000);
+  return Math.max(1, diff); // тот же день = 1 сутки; 10–12 = 2 суток
+}
+function rentalEstimate() {
+  const tool = toolById(toolSelect.value || selectedToolId);
+  const days = rentalDays(dateFrom.value, dateTo.value);
+  if (!tool || !days) return null;
+  const rent = days * tool.pricePerDay;
+  return { tool, days, rent, deposit: tool.deposit, totalHold: rent + tool.deposit };
+}
+function renderRental() {
+  const est = rentalEstimate();
+  const empty = document.getElementById("rental-empty");
+  const list = document.getElementById("rental-lines");
+  if (!est) {
+    empty.classList.remove("hidden");
+    list.classList.add("hidden");
+    list.innerHTML = "";
+    return;
+  }
+  empty.classList.add("hidden");
+  list.classList.remove("hidden");
+  const dayWord = plural(est.days, "сутки", "суток", "суток");
+  list.innerHTML =
+    "<li><span>" + est.tool.name + "</span><span></span></li>" +
+    "<li><span>" + est.days + " " + dayWord + " × " + money(est.tool.pricePerDay) + ' <span class="example-tag">пример</span></span><span class="amt">' + money(est.rent) + "</span></li>" +
+    "<li class='total'><span>Аренда примерно</span><span class='total-value'>" + money(est.rent) + "</span></li>" +
+    "<li><span>Залог (обычно возвращается) <span class='example-tag'>пример</span></span><span class='amt'>" + money(est.deposit) + "</span></li>" +
+    "<li><span>К оплате ориентировочно с залогом</span><span class='sum'>" + money(est.totalHold) + "</span></li>" +
+    "<li><span>Это пример по заглушкам в настройках страницы, не оферта</span><span></span></li>";
+}
+function rentalMessage() {
+  const est = rentalEstimate();
+  const name = document.getElementById("rental-name").value.trim();
+  const phone = document.getElementById("rental-phone").value.trim();
+  const comment = document.getElementById("rental-comment").value.trim();
+  const parts = ["Здравствуйте! Пишу по демо-сайту «" + SITE.brand + "». Хочу запросить аренду инструмента."];
+  if (est) {
+    parts.push("Инструмент: " + est.tool.name);
+    parts.push("Даты: " + dateFrom.value + " — " + dateTo.value + " (" + est.days + " " + plural(est.days, "сутки", "суток", "суток") + ")");
+    parts.push("Примерная аренда по сайту: " + money(est.rent) + ", залог: " + money(est.deposit) + " (цены примерные, не оферта).");
+  } else {
+    const t = toolById(toolSelect.value);
+    if (t) parts.push("Инструмент: " + t.name);
+    parts.push("Даты пока не выбраны полностью.");
+  }
+  if (name) parts.push("Имя: " + name);
+  if (phone) parts.push("Телефон: " + phone);
+  if (comment) parts.push("Комментарий: " + comment);
+  return parts.join("\n");
+}
+document.getElementById("rental-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  openWhatsApp(rentalMessage(), document.getElementById("rental-preview"));
+});
+renderFilters();
+fillToolSelect();
+renderTools();
+renderRental();
+
+/* --- lead form --- */
+document.getElementById("lead-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = document.getElementById("lead-name").value.trim();
+  const phone = document.getElementById("lead-phone").value.trim();
+  const topic = document.getElementById("lead-topic");
+  const area = document.getElementById("lead-area").value.trim();
+  const room = document.getElementById("lead-room").value.trim();
+  const message = document.getElementById("lead-message").value.trim();
+  const parts = ["Здравствуйте! Пишу по демо-сайту «" + SITE.brand + "» (" + SITE.city + ")."];
+  parts.push("Тема: " + topic.options[topic.selectedIndex].text);
+  if (name) parts.push("Имя: " + name);
+  if (phone) parts.push("Телефон: " + phone);
+  if (area) parts.push("Площадь: " + area + " м²");
+  if (room) parts.push("Комната: " + room);
+  if (message) parts.push(message);
+  else parts.push("Прошу связаться со мной.");
+  openWhatsApp(parts.join("\n"), document.getElementById("lead-preview"));
+});
+
+/* Expose for headless checks */
+window.__demo = {
+  SITE, PRICE_CONFIG, RENTAL_CONFIG,
+  computeArea, calcEstimate, rentalDays, rentalEstimate,
+  money, plural, hasRealPhone, waUrl,
+  setAreaManual(v) { areaManual = v; },
+  setTool(id) { selectedToolId = id; toolSelect.value = id; renderTools(); renderRental(); }
+};
+</script>
+</body>
+</html>
